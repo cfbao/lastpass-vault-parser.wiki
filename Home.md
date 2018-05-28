@@ -1,1 +1,1 @@
-Welcome to the lastpass-vault-parser wiki!
+[LastPass Vault Format](/cfbao/lastpass-vault-parser/wiki/LastPass-Vault-Format)
