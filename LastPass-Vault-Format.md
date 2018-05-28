@@ -1,5 +1,3 @@
-# LastPass Vault Format
-
 ### Overall structure of the vault
 
 A LastPass vault consists of multiple data blocks, each with its own structure storing different types of information.
